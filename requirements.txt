@@ -1,0 +1,16 @@
+streamlit
+PyPDF2
+keybert
+sentence-transformers
+faiss-cpu
+chromadb
+requests
+python-dotenv
+transformers
+huggingface-hub
+numpy
+scikit-learn
+nltk
+tqdm
+torch
+langchain ollama
